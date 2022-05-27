@@ -1,4 +1,4 @@
-### Simple Sample (user only)
+### Simple example (user only)
 
 #### Resource
 
@@ -109,7 +109,7 @@
 </resource>
 ```
 
-### Complex Sample (user and group)
+### Complex example (user and group)
 
 #### Resource
 
