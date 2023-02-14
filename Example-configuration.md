@@ -1,6 +1,6 @@
-### Simple example (user only)
+# Simple example (user only)
 
-#### Resource
+## Resource
 
 ```xml
 <resource
@@ -109,9 +109,9 @@
 </resource>
 ```
 
-### Complex example (user and group)
+# Complex example (user and group)
 
-#### Resource
+## Resource
 
 ```xml
 <resource xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
